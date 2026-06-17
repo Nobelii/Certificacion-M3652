@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Página de ejemplo</title>
+  <style>
+    :root {
+      --bg: #f7f6f2;
+      --card: #ffffff;
+      --text: #222;
+      --muted: #666;
+      --primary: #01696f;
+      --primary-hover: #0c4e54;
+      --border: #d9d9d9;
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--primary);
+      color: white;
+      padding: 24px;
+      text-align: center;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+    }
+
+    h1, h2 {
+      margin-top: 0;
+    }
+
+    p {
+      color: var(--muted);
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 12px 18px;
+      background: var(--primary);
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      transition: background 0.2s ease;
+    }
+
+    .btn:hover {
+      background: var(--primary-hover);
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mi página HTML</h1>
+    <p style="color: #eaf7f7;">Este es un ejemplo simple y funcional.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Bienvenido</h2>
+      <p>
+        Esta página fue creada como ejemplo básico de HTML y CSS. Tiene un encabezado,
+        una tarjeta de contenido, un botón y un pie de página.
+      </p>
+      <a href="#" class="btn">Botón de ejemplo</a>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Ejemplo de página sencilla
+  </footer>
+</body>
+</html>
